@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }} ｜ Sage</title>
+<meta name="description" content="{{ page.summary | default: '我是 Sage，透過文字、對話與 TAT 練習，陪你在生活裡慢慢理解自己。' | escape }}">
+<link rel="stylesheet" href="/sage.css">
+</head>
+<body>
+{% capture logo %}<a class="brand" href="/" aria-label="Sage 首頁"><svg viewBox="0 0 40 52" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.4"><path d="M6 50Q12 29 29 12M14 32Q0 27 5 12Q14 20 14 32ZM19 24Q16 9 28 2Q28 13 19 24ZM22 21Q29 11 39 12Q34 21 22 21ZM12 36Q21 24 34 26Q24 36 12 36Z"/></svg>Sage</a>{% endcapture %}
+<header><div class="bar">{{ logo }}
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="導覽選單">☰</button>
+<nav id="nav">
+{% assign links = '首頁,關於 Sage,TAT 療癒,拾光手記,與我同行' | split: ',' %}
+{% assign paths = '/,/about/,/tat/,/journal/,/work/' | split: ',' %}
+{% for item in links %}{% assign path = paths[forloop.index0] %}
+<a href="{{ path }}" {% if page.url == path or page.layout == 'post' and path == '/journal/' %}class="active"{% endif %}>{{ item }}</a>
+{% endfor %}
+</nav>
+<a class="pill" href="/work/#contact">聯繫諮詢 <span>↗</span></a>
+</div></header>
+<main>{{ content }}</main>
+<footer><div class="bar">{{ logo }}<small>© {{ site.time | date: "%Y" }} Sage</small><a href="/work/#contact">聯繫諮詢 ↗</a></div></footer>
+<script>
+const menu = document.querySelector('#menu');
+function toggle(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  document.querySelector('nav').classList.toggle('open', open);
+}
+menu.onclick = () => toggle(menu.getAttribute('aria-expanded') !== 'true');
+document.addEventListener('keydown', event => { if(event.key === 'Escape') toggle(false); });
+</script>
+</body></html>

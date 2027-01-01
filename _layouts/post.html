@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="reading">
+<a class="eyebrow" href="/journal/">← 拾光手記</a>
+<h1>{{ page.title | escape }}</h1>
+<p class="meta">{{ page.topic | escape }}　·　{{ page.date | date: "%Y.%m.%d" }}</p>
+{% if page.cover %}<img src="/{{ page.cover }}" alt="">{% endif %}
+{{ content }}
+<hr>
+<a class="more" href="/journal/">回到所有文章</a>
+</article>
