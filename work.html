@@ -1,0 +1,30 @@
+---
+layout: default
+title: 與我同行
+permalink: /work/
+---
+<article class="reading">
+<div class="eyebrow">Work with me</div>
+<h1>一對一的內在探索</h1>
+<p>有時候，身邊的人都很願意幫忙，你卻還是希望有人先聽你說完。我想留一段這樣的時間給你。從最近的一件小事談起，慢慢看清自己在意的是什麼。</p>
+<a href="#contact" class="more">我想先問問</a>
+<h2>我們怎麼開始？</h2>
+<h3>01　先來一封短短的信</h3>
+<p>告訴我怎麼稱呼你，以及你想了解的事。像「我好像很怕拒絕別人，想知道可以怎麼談」就足夠了。</p>
+<h3>02　確認方式，再決定是否預約</h3>
+<p>我會回信說明可安排的時段、進行方式、時長與費用。等你考慮好，我們雙方確認後才算預約完成。</p>
+<h3>03　見面與整理</h3>
+<p>我們從對話開始，視你的意願加入 <a href="/tat/"><u>TAT 練習</u></a>。最後留一些時間，整理想帶回生活裡的發現。</p>
+<h2>你可能想問</h2>
+<details><summary>我沒有練習過 TAT，也可以嗎？</summary><p>可以。我會先說明每一步，也會詢問你的意願。你可以只從對話開始。</p></details>
+<details><summary>需要把事情從頭到尾說一遍嗎？</summary><p>可以只談現在困擾你的部分。遇到想保留的細節，說一句「這裡我想先跳過」就好。</p></details>
+<details><summary>這是心理治療嗎？</summary><p>我提供的是自我覺察與探索的陪伴，無法提供診斷或取代專業治療。若你有醫療或心理治療需求，請洽合格專業人員。</p></details>
+<section id="contact"><div class="eyebrow">Contact</div><h2>寫信給 Sage</h2>
+{% if site.email and site.email != "" %}
+<p>初次來信請簡單說明想詢問的事，避免提供病歷或私密細節。你也可以複製下方信箱，自行寄信。</p>
+<a class="pill" href="mailto:{{ site.email | escape }}?subject=一對一陪伴諮詢">{{ site.email | escape }} ↗</a>
+{% else %}
+<p>諮詢信箱準備中，目前尚未開放預約。聯繫方式會公布在這裡。</p>
+{% endif %}
+</section>
+</article>

@@ -1,0 +1,6 @@
+title: Sage
+lang: zh-Hant
+timezone: Asia/Taipei
+permalink: /journal/:title/
+email: ""
+exclude: [README.md, WRITING.md]

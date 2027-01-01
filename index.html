@@ -1,58 +1,28 @@
-<!doctype html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>greensagetzu ｜ 個人網站</title>
-<style>
-* { box-sizing: border-box }
-body { margin: auto; width: min(90%, 960px); background: #faf9f2; color: #183e35; font: 17px/1.65 system-ui, sans-serif }
-header, section, article a { display: flex; align-items: center; justify-content: space-between }
-header { padding: 24px 0; font-weight: 600; border-bottom: 1px solid #becdc1 }
-a { color: inherit; text-decoration: none }
-a:hover, a:focus-visible { color: #a44223; text-decoration: underline }
-section { padding: 7% 0; gap: 4% }
-svg { width: 40% }
-h1 { font: 500 clamp(38px, 7vw, 82px)/1.12 Georgia, serif; letter-spacing: -.055em; margin: 12px 0 22px }
-p { margin: 0; color: #48665d }
-h2 { font-size: 20px; margin: 0 0 14px }
-article a { border-top: 1px solid #becdc1; padding: 16px 0; font-size: 22px }
-small { margin-left: auto; padding-right: 24px; font: 14px monospace; color: #48665d }
-article { margin-bottom: 50px }
-@media(max-width: 640px) {
-  section { flex-direction: column; align-items: start; padding: 40px 0 28px }
-  h1 { font-size: 13vw }
-  svg { width: 100%; margin-top: 24px; max-height: 220px }
-}
-</style>
-</head>
-<body>
-<header>greensagetzu <a href="https://github.com/greensagetzu">GitHub ↗</a></header>
-<main>
-<section>
-<div>
-  <p>嗨，我是</p>
-  <h1>greensagetzu</h1>
-  <p>這裡收錄了我的 C 和 Python 專案。<br>點選下方的專案，就能在 GitHub 查看原始碼。</p>
+---
+layout: list
+title: 光與影的平衡旅程
+limit: 3
+---
+<section class="hero">
+<div class="wrap">
+<div class="eyebrow">Light &amp; Shadow</div>
+<h1>光與影的平衡旅程</h1>
+<p>有些感受，需要一點時間才說得清楚。<br>在這裡，你可以慢慢來。</p>
+<a class="pill" href="/work/">了解一對一陪伴 <span>→</span></a>
 </div>
-<svg viewBox="0 0 400 320" aria-hidden="true">
-  <clipPath id="sky"><rect width="400" height="320" rx="120"/></clipPath>
-  <g clip-path="url(#sky)">
-    <path fill="#e6ebdb" d="M0 0H400V320H0Z"/>
-    <circle cx="265" cy="98" r="49" fill="#ec8b56"/>
-    <path fill="#9ebaa0" d="M0 182L108 76 180 138 213 117 400 208V320H0Z"/>
-    <path fill="#528574" d="M0 224Q80 160 184 195T400 120V320H0Z"/>
-    <path fill="#1c5046" d="M0 156Q124 264 248 232T400 187V320H0Z"/>
-    <path fill="#faf9f2" d="M0 310Q104 252 280 232Q130 262 82 320H0Z"/>
-  </g>
-</svg>
 </section>
-<article>
-<h2>近期專案</h2>
-<a href="https://github.com/greensagetzu/toll">toll <small>C</small>↗</a>
-<a href="https://github.com/greensagetzu/converter">converter <small>Python</small>↗</a>
-<a href="https://github.com/greensagetzu/remote">remote <small>Python</small>↗</a>
-</article>
-</main>
-</body>
-</html>
+<section class="wrap pair">
+<img src="/chair.webp" alt="窗邊的木椅與書">
+<div><div class="eyebrow">About Sage</div>
+<h2>你好，我是 Sage。</h2>
+<p>我常常好奇，當我們說「沒關係」的時候，心裡那句還沒說出口的話是什麼？</p>
+<p>我也在學著聽懂自己的回答。透過書寫、傾聽與 TAT 練習，我陪人一起看看，那些在生活裡反覆出現的感受，想讓我們知道些什麼。</p>
+<a href="/about/" class="more">多認識我一點</a></div>
+</section>
+<section class="band"><div class="wrap pair reverse">
+<img loading="lazy" src="/leaves.webp" alt="光穿過綠葉">
+<div><div class="eyebrow">TAT Healing</div>
+<h2>給感受一點空間</h2>
+<p>有時候，道理都想通了，身體卻還是緊繃著。TAT 結合輕觸與專注，讓我們有機會停下來，留意那些還說不出名字的感覺。</p>
+<a href="/tat/" class="more">認識 TAT</a></div>
+</div></section>
